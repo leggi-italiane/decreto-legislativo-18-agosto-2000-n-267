@@ -125,7 +125,7 @@
 - [Articolo 107 · Funzioni e responsabilta' della dirigenza](art-107.md)
 - [Articolo 108 · Direttore generale](art-108.md)
 - [Articolo 109 · Conferimento di funzioni dirigenziali](art-109.md)
-- [Articolo 110 · Incarichi a contratto](art-110.md)
+- [Art. 110. · Incarichi a contratto](art-110.md)
 - [Articolo 111 · Adeguamento della disciplina della dirigenza](art-111.md)
 - [TITOLO V · SERVIZI E INTERVENTI PUBBLICI LOCALI](altro/chp_XV.md)
 - [Art. 112. · Servizi pubblici locali](art-112.md)
