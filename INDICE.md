@@ -11,6 +11,7 @@
 - [Articolo 5 · Programmazione regionale e locale](art-005.md)
 - [Articolo 6 · Statuti comunali e provinciali](art-006.md)
 - [Art. 7. · Regolamenti](art-007.md)
+- [Art. 7-bis. · Sanzioni amministrative](art-007-bis.md)
 - [Articolo 8 · Partecipazione popolare](art-008.md)
 - [Articolo 9 · Azione popolare e delle associazioni di protezione ambientale](art-009.md)
 - [Articolo 10 · Diritto di accesso e di informazione](art-010.md)
