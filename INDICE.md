@@ -130,7 +130,7 @@
 - [Articolo 111 · Adeguamento della disciplina della dirigenza](art-111.md)
 - [TITOLO V · SERVIZI E INTERVENTI PUBBLICI LOCALI](altro/chp_XV.md)
 - [Art. 112. · Servizi pubblici locali](art-112.md)
-- [Art. 113.](art-113.md)
+- [Art. 113. · (Gestione delle reti ed erogazione dei servizi pubblici locali di rilevanza economica)](art-113.md)
 - [Art. 113-bis.](art-113-bis.md)
 - [Articolo 114 · Aziende speciali ed istituzioni](art-114.md)
 - [Art. 115. · Trasformazione delle aziende speciali in societa' per azioni](art-115.md)
