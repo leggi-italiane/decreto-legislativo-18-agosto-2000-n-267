@@ -313,6 +313,7 @@
 - [Articolo 267 · Prescrizioni sulla dotazione organica](art-267.md)
 - [Articolo 268 · Ricostituzione di disavanzo di amministrazione o di debiti fuori bilancio](art-268.md)
 - [Art. 268-bis. · (Procedura straordinaria per fronteggiare ulteriori passivita')](art-268-bis.md)
+- [Art. 268-ter. · (Effetti del ricorso alla procedura straordinaria di cui all'articolo 268-bis)](art-268-ter.md)
 - [Articolo 269 · Modalita' applicative della procedura di risanamento](art-269.md)
 - [PARTE III · Associazioni degli enti locali](altro/chp_XLII.md)
 - [Articolo 270 · Contributi associativi](art-270.md)
