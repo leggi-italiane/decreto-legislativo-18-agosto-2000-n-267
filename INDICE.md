@@ -228,6 +228,7 @@
 - [Articolo 196 · Controllo di gestione](art-196.md)
 - [Articolo 197 · Modalita' del controllo di gestione](art-197.md)
 - [Art. 198. · Referto del controllo di gestione](art-198.md)
+- [Art. 198-bis. · (Comunicazione del referto)](art-198-bis.md)
 - [TITOLO IV · INVESTIMENTI CAPO I Principi generali](altro/chp_XXVII.md)
 - [Articolo 199 · Fonti di finanziamento](art-199.md)
 - [Articolo 200 · Programmazione degli investimenti](art-200.md)
