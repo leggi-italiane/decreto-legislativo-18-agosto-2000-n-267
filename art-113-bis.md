@@ -1,8 +1,4 @@
-## Art. 113-bis.
-
-(Gestione dei servizi pubblici locali
-
-privi di rilevanza economica )
+## Art. 113-bis. · (Gestione dei servizi pubblici locali privi di rilevanza economica)
 
 1. Ferme restando le disposizioni previste per i singoli settori, i servizi pubblici locali privi di rilevanza economica sono gestiti mediante affidamento diretto a:
 
@@ -16,6 +12,8 @@ c) societa' a capitale interamente pubblico a condizione che gli enti pubblici t
 
 3. Gli enti locali possono procedere all'affidamento diretto dei servizi culturali e del tempo libero anche ad associazioni e fondazioni da loro costituite o partecipate.
 
-4. COMMA ABROGATO DAL D.L. 30 SETTEMBRE 2003, N. 269, CONVERTITO CON MODIFICAZIONI DALLA L. 24 NOVEMBRE 2003, N. 326
+4. COMMA ABROGATO DAL D.L. 30 SETTEMBRE 2003, N. 269, CONVERTITO
+
+CON MODIFICAZIONI DALLA L. 24 NOVEMBRE 2003, N. 326
 
 5. I rapporti tra gli enti locali ed i soggetti erogatori dei servizi di cui al presente articolo sono regolati da contratti di servizio.
