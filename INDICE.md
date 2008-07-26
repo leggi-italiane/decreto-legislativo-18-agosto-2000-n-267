@@ -64,7 +64,7 @@
 - [Articolo 51 · Durata del mandato del sindaco, del presidente della provincia e dei consigli. Limitazione dei mandati](art-051.md)
 - [Articolo 52 · Mozione di sfiducia](art-052.md)
 - [art. 53](art-053.md)
-- [Art. 54.](art-054.md)
+- [Art. 54. · (Attribuzioni del sindaco nelle funzioni di competenza statale)](art-054.md)
 - [CAPO II · Incandidabilita', ineleggibilita', incompatibilita'](altro/chp_IX.md)
 - [Articolo 55 · Elettorato passivo](art-055.md)
 - [Articolo 56 · Requisiti della candidatura](art-056.md)
