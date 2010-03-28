@@ -27,7 +27,7 @@
 - [CAPO II · Provincia](altro/chp_IV.md)
 - [Articolo 19 · Funzioni](art-019.md)
 - [Articolo 20 · Compiti di programmazione](art-020.md)
-- [Articolo 21 · Circondari e revisione delle circoscrizioni provinciali](art-021.md)
+- [Articolo 21 · Revisione delle circoscrizioni provinciali](art-021.md)
 - [CAPO III · Aree metropolitane](altro/chp_V.md)
 - [Articolo 22 · Aree metropolitane](art-022.md)
 - [Articolo 23 · Citta' metropolitane](art-023.md)
