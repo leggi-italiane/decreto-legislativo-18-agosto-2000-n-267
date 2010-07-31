@@ -117,8 +117,6 @@
 - [Articolo 99 · Nomina](art-099.md)
 - [Articolo 100 · Revoca](art-100.md)
 - [Art. 101. · Disponibilita' e mobilita'](art-101.md)
-- [Art. 102. · Agenzia autonoma per la gestione dell'albo dei segretari comunali e provinciali](art-102.md)
-- [Articolo 103 · Organizzazione e funzionamento dell'Agenzia autonoma](art-103.md)
 - [Articolo 104 · Scuola superiore della pubblica amministrazione locale e scuole regionali e interregionali](art-104.md)
 - [Articolo 105 · Regioni a statuto speciale](art-105.md)
 - [Articolo 106 · Disposizioni finali e transitorie](art-106.md)
