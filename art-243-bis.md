@@ -1,0 +1,49 @@
+## Art. 243-bis. · (Procedura di riequilibrio finanziario pluriennale)
+
+1. I comuni e le province per i quali, anche in considerazione delle pronunce delle competenti sezioni regionali della Corte dei conti sui bilanci degli enti, sussistano squilibri strutturali del bilancio in grado di provocare il dissesto finanziario, nel caso in cui le misure di cui agli articoli 193 e 194 non siano sufficienti a superare le condizioni di squilibrio rilevate, possono ricorrere, con deliberazione consiliare alla procedura di riequilibrio finanziario pluriennale prevista dal presente articolo. La predetta procedura non puo' essere iniziata qualora la sezione regionale della Corte dei Conti provveda, a decorrere dalla data di entrata in vigore della presente disposizione, ai sensi dell'articolo 6, comma 2, del decreto legislativo 6 settembre 2011, n. 149, ad assegnare un termine per l'adozione delle misure correttive di cui al comma 6, lettera a), del presente articolo.
+
+2. La deliberazione di ricorso alla procedura di riequilibrio finanziario pluriennale e' trasmessa, entro 5 giorni dalla data di esecutivita', alla competente sezione regionale della Corte dei conti e al Ministero dell'interno.
+
+3. Il ricorso alla procedura di cui al presente articolo sospende temporaneamente la possibilita' per la Corte dei Conti di assegnare, ai sensi dell'articolo 6, comma 2, del decreto legislativo 6 settembre 2011, n. 149, il termine per l'adozione delle misure correttive di cui al comma 6, lettera a), del presente articolo.
+
+4. Le procedure esecutive intraprese nei confronti dell'ente sono sospese dalla data di deliberazione di ricorso alla procedura di riequilibrio finanziario pluriennale fino alla data di approvazione o di diniego di approvazione del piano di riequilibrio pluriennale di cui all'articolo 243-quater, commi 1 e 3.
+
+5. Il consiglio dell'ente locale, entro il termine perentorio di 60 giorni dalla data di esecutivita' della delibera di cui al comma 1, delibera un piano di riequilibrio finanziario pluriennale della durata massima di dieci anni, compreso quello in corso, corredato del parere dell'organo di revisione economico-finanziario.
+
+6. Il piano di riequilibrio finanziario pluriennale deve tenere conto di tutte le misure necessarie a superare le condizioni di squilibrio rilevate e deve, comunque, contenere:
+
+a) le eventuali misure correttive adottate dall'ente locale in considerazione dei comportamenti difformi dalla sana gestione finanziaria e del mancato rispetto degli obiettivi posti con il patto di stabilita' interno accertati dalla competente sezione regionale della Corte dei conti;
+
+b) la puntuale ricognizione, con relativa quantificazione, dei fattori di squilibrio rilevati, dell'eventuale disavanzo di amministrazione risultante dall'ultimo rendiconto approvato e di eventuali debiti fuori bilancio;
+
+c) l'individuazione, con relative quantificazione e previsione dell'anno di effettivo realizzo, di tutte le misure necessarie per ripristinare l'equilibrio strutturale del bilancio, per l'integrale ripiano del disavanzo di amministrazione accertato e per il finanziamento dei debiti fuori bilancio entro il periodo massimo di dieci anni, a partire da quello in corso alla data di accettazione del piano;
+
+d) l'indicazione, per ciascuno degli anni del piano di riequilibrio, della percentuale di ripiano del disavanzo di amministrazione da assicurare e degli importi previsti o da prevedere nei bilanci annuali e pluriennali per il finanziamento dei debiti fuori bilancio.
+
+7. Ai fini della predisposizione del piano, l'ente e' tenuto ad effettuare una ricognizione di tutti i debiti fuori bilancio riconoscibili ai sensi dell'articolo 194. Per il finanziamento dei debiti fuori bilancio l'ente puo' provvedere anche mediante un piano di rateizzazione, della durata massima pari agli anni del piano di riequilibrio, compreso quello in corso, convenuto con i creditori.
+
+8. Al fine di assicurare il prefissato graduale riequilibrio finanziario, per tutto il periodo di durata del piano, l'ente:
+
+a) puo' deliberare le aliquote o tariffe dei tributi locali nella misura massima consentita, anche in deroga ad eventuali limitazioni disposte dalla legislazione vigente;
+
+b) e' soggetto ai controlli centrali in materia di copertura di costo di alcuni servizi, di cui all'articolo 243, comma 2, ed e' tenuto ad assicurare la copertura dei costi della gestione dei servizi a domanda individuale prevista dalla lettera a) del medesimo articolo 243, comma 2;
+
+c) e' tenuto ad assicurare, con i proventi della relativa tariffa, la copertura integrale dei costi della gestione del servizio di smaltimento dei rifiuti solidi urbani e del servizio acquedotto;
+
+d) e' soggetto al controllo sulle dotazioni organiche e sulle assunzioni di personale previsto dall'articolo 243, comma 1;
+
+e) e' tenuto ad effettuare una revisione straordinaria di tutti i residui attivi e passivi conservati in bilancio, stralciando i residui attivi inesigibili o di dubbia esigibilita' da inserire nel conto del patrimonio fino al compimento dei termini di prescrizione, nonche' una sistematica attivita' di accertamento delle posizioni debitorie aperte con il sistema creditizio e dei procedimenti di realizzazione delle opere pubbliche ad esse sottostanti ed una verifica della consistenza ed integrale ripristino dei fondi delle entrate con vincolo di destinazione;
+
+f) e' tenuto ad effettuare una rigorosa revisione della spesa con indicazione di precisi obiettivi di riduzione della stessa, nonche' una verifica e relativa valutazione dei costi di tutti i servizi erogati dall'ente e della situazione di tutti gli organismi e delle societa' partecipati e dei relativi costi e oneri comunque a carico del bilancio dell'ente;
+
+g) puo' procedere all'assunzione di mutui per la copertura di debiti fuori bilancio riferiti a spese di investimento in deroga ai limiti di cui all'articolo 204, comma 1, previsti dalla legislazione vigente, nonche' accedere al Fondo di rotazione per assicurare la stabilita' finanziaria degli enti locali di cui all'articolo 243-ter, a condizione che si sia avvalso della facolta' di deliberare le aliquote o tariffe nella misura massima prevista dalla lettera a), che abbia previsto l'impegno ad alienare i beni patrimoniali disponibili non indispensabili per i fini istituzionali dell'ente e che abbia provveduto alla rideterminazione della dotazione organica ai sensi dell'articolo 259, comma 6, fermo restando che la stessa non puo' essere variata in aumento per la durata del piano di riequilibrio.
+
+9. In caso di accesso al Fondo di rotazione di cui all'articolo 243-ter, l'Ente deve adottare entro il termine dell'esercizio finanziario le seguenti misure di riequilibrio della parte corrente del bilancio:
+
+a) a decorrere dall'esercizio finanziario successivo, riduzione delle spese di personale, da realizzare in particolare attraverso l'eliminazione dai fondi per il finanziamento della retribuzione accessoria del personale dirigente e di quello del comparto, delle risorse di cui agli articoli 15, comma 5, e 26, comma 3, dei Contratti collettivi nazionali di lavoro del 1° aprile 1999 (comparto) e del 23 dicembre 1999 (dirigenza), per la quota non connessa all'effettivo incremento delle dotazioni organiche;
+
+b) entro il termine di un triennio, riduzione almeno del dieci per cento delle spese per prestazioni di servizi, di cui all'intervento 03 della spesa corrente;
+
+c) entro il termine di un triennio, riduzione almeno del venticinque per cento delle spese per trasferimenti, di cui all'intervento 05 della spesa corrente, finanziate attraverso risorse proprie;
+
+d) blocco dell'indebitamento, fatto salvo quanto previsto dal primo periodo del comma 8, lettera g), per i soli mutui connessi alla copertura di debiti fuori bilancio pregressi.
