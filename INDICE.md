@@ -9,7 +9,7 @@
 - [Articolo 3 · Autonomia dei comuni e delle province](art-003.md)
 - [Articolo 4 · Sistema regionale delle autonomie locali](art-004.md)
 - [Articolo 5 · Programmazione regionale e locale](art-005.md)
-- [Articolo 6 · Statuti comunali e provinciali](art-006.md)
+- [Articolo 6](art-006.md)
 - [Art. 7. · Regolamenti](art-007.md)
 - [Art. 7-bis. · Sanzioni amministrative](art-007-bis.md)
 - [Articolo 8 · Partecipazione popolare](art-008.md)
