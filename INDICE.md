@@ -68,8 +68,6 @@
 - [Articolo 55 · Elettorato passivo](art-055.md)
 - [Articolo 56 · Requisiti della candidatura](art-056.md)
 - [Articolo 57 · Obbligo di opzione](art-057.md)
-- [Art. 58. · Cause ostative alla candidatura](art-058.md)
-- [Art. 59. · Sospensione e decadenza di diritto](art-059.md)
 - [Art. 60. · Ineleggibilita'](art-060.md)
 - [Art. 61. · Ineleggibilita' e incompatibilita' alla carica di sindaco e presidente di provincia](art-061.md)
 - [Articolo 62 · Decadenza dalla carica di sindaco e di presidente della provincia](art-062.md)
