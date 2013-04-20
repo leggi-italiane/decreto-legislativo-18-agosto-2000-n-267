@@ -50,7 +50,6 @@
 - [Articolo 39 · Presidenza dei consigli comunali e provinciali](art-039.md)
 - [Articolo 40 · Convocazione della prima seduta del consiglio](art-040.md)
 - [Articolo 41 · Adempimenti della prima seduta](art-041.md)
-- [Art. 41-bis. · (Obblighi di trasparenza dei titolari di cariche elettive e di governo).](art-041-bis.md)
 - [Art. 42. · Attribuzioni dei consigli](art-042.md)
 - [Articolo 43 · Diritti dei consiglieri](art-043.md)
 - [Articolo 44 · Garanzia delle minoranze e controllo consiliare](art-044.md)
