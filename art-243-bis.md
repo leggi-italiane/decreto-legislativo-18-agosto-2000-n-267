@@ -8,7 +8,7 @@
 
 4. Le procedure esecutive intraprese nei confronti dell'ente sono sospese dalla data di deliberazione di ricorso alla procedura di riequilibrio finanziario pluriennale fino alla data di approvazione o di diniego di approvazione del piano di riequilibrio pluriennale di cui all'articolo 243-quater, commi 1 e 3.
 
-5. Il consiglio dell'ente locale, entro il termine perentorio di 60 giorni dalla data di esecutivita' della delibera di cui al comma 1, delibera un piano di riequilibrio finanziario pluriennale della durata massima di dieci anni, compreso quello in corso, corredato del parere dell'organo di revisione economico-finanziario.
+5. Il consiglio dell'ente locale, entro il termine perentorio di 60 giorni dalla data di esecutivita' della delibera di cui al comma 1, delibera un piano di riequilibrio finanziario pluriennale della durata massima di dieci anni, compreso quello in corso, corredato del parere dell'organo di revisione economico-finanziario. Qualora, in caso di inizio mandato, la delibera di cui al presente comma risulti gia' presentata dalla precedente amministrazione, ordinaria o commissariale, e non risulti ancora intervenuta la delibera della Corte dei conti di approvazione o di diniego di cui all'articolo 243-quater, comma 3, l'amministrazione in carica ha facolta' di rimodulare il piano di riequilibrio, presentando la relativa delibera nei sessanta giorni successivi alla sottoscrizione della relazione di cui all'articolo 4-bis, comma 2, del decreto legislativo 6 settembre 2011, n. 149.
 
 6. Il piano di riequilibrio finanziario pluriennale deve tenere conto di tutte le misure necessarie a superare le condizioni di squilibrio rilevate e deve, comunque, contenere:
 
