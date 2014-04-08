@@ -72,7 +72,7 @@
 - [Articolo 62 · Decadenza dalla carica di sindaco e di presidente della provincia](art-062.md)
 - [Art. 63. · Incompatibilita'](art-063.md)
 - [Art. 64. · Incompatibilita' tra consigliere comunale e provinciale e assessore nella rispettiva giunta](art-064.md)
-- [Articolo 65 · Incompatibilita' per consigliere regionale, provinciale, comunale e circoscrizionale](art-065.md)
+- [Articolo 65 · (Incompatibilita' per consigliere regionale, comunale e circoscrizionale).](art-065.md)
 - [Articolo 66 · Incompatibilita' per gli organi delle aziende sanitarie locali e ospedaliere](art-066.md)
 - [Articolo 67 · Esimente alle cause di ineleggibilita' o incompatibilita'](art-067.md)
 - [Articolo 68 · Perdita delle condizioni di eleggibilita' e incompatibilita'](art-068.md)
