@@ -289,6 +289,7 @@
 - [Art. 243-ter. · (Fondo di rotazione per assicurare la stabilita' finanziaria degli enti locali)](art-243-ter.md)
 - [Art. 243-quater. · (Esame del piano di riequilibrio finanziario pluriennale e controllo sulla relativa attuazione)](art-243-quater.md)
 - [art. 243-quinquies](art-243-quinquies.md)
+- [Art. 243-sexies. · (Pagamento di debiti).](art-243-sexies.md)
 - [CAPO II · Enti locali dissestati: disposizioni generali](altro/chp_XXXVIII.md)
 - [Articolo 244 · Dissesto finanziario](art-244.md)
 - [Articolo 245 · Soggetti della procedura di risanamento](art-245.md)
