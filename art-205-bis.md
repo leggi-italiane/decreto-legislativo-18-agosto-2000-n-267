@@ -18,4 +18,6 @@ e) deve essere indicata la natura delle spese da finanziare e, ove necessario, a
 
 f) deve essere rispettata la misura massima di tasso applicabile alle aperture di credito i cui criteri di determinazione sono demandati ad apposito decreto del Ministro dell'economia e delle finanze, di concerto con il Ministro dell'interno.
 
+3-bis. Il contratto di cui al comma 3 puo' prevedere l'erogazione dei singoli tiraggi sulla base di scritture private ovvero di atti di quietanza, fermo restando, al termine di periodi di tempo contrattualmente predeterminati, la formalizzazione dell'insieme dei tiraggi effettuati con unico atto pubblico.
+
 4. Le aperture di credito sono soggette, al pari delle altre forme di indebitamento, al monitoraggio di cui all'articolo 41 della legge 28 dicembre 2001, n. 448, nei termini e nelle modalita' previsti dal relativo regolamento di attuazione, di cui al decreto del Ministro dell'economia e delle finanze 1° dicembre 2003, n. 389.
