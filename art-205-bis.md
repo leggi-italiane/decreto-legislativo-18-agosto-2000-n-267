@@ -6,7 +6,7 @@
 
 3. I contratti di apertura di credito devono, a pena di nullita', essere stipulati in forma pubblica e contenere le seguenti clausole e condizioni:
 
-a) la banca e' tenuta ad effettuare erogazioni, totali o parziali, dell'importo del contratto in base alle richieste di volta in volta inoltrate dall'ente e previo rilascio da parte di quest'ultimo delle relative delegazioni di pagamento ai sensi dell'articolo 206. L'erogazione dell'intero importo messo a disposizione al momento della contrazione dell'apertura di credito ha luogo nel termine massimo di tre anni, ferma restando la possibilita' per l'ente locale di disciplinare contrattualmente le condizioni economiche di un eventuale utilizzo parziale;
+a) la banca e' tenuta ad effettuare erogazioni, totali o parziali, dell'importo del contratto in base alle richieste di volta in volta inoltrate dall'ente e previo rilascio da parte di quest'ultimo delle relative delegazioni di pagamento ai sensi dell'articolo 206. PERIODO SOPPRESSO DAL D.LGS. 23 GIUGNO 2011, N. 118, COME MODIFICATO DAL D.LGS. 10 AGOSTO 2014, N. 126, A SUA VOLTA MODIFICATO DALL'AVVISO DI RETTIFICA IN G.U. 10/03/2015, N. 57
 
 b) gli interessi sulle aperture di credito devono riferirsi ai soli importi erogati. L'ammortamento di tali importi deve avere una durata non inferiore a cinque anni con decorrenza dal 1° gennaio o dal 1° luglio successivi alla data dell'erogazione;
 
