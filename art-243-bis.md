@@ -44,10 +44,18 @@ g) puo' procedere all'assunzione di mutui per la copertura di debiti fuori bilan
 
 a) a decorrere dall'esercizio finanziario successivo, riduzione delle spese di personale, da realizzare in particolare attraverso l'eliminazione dai fondi per il finanziamento della retribuzione accessoria del personale dirigente e di quello del comparto, delle risorse di cui agli articoli 15, comma 5, e 26, comma 3, dei Contratti collettivi nazionali di lavoro del 1° aprile 1999 (comparto) e del 23 dicembre 1999 (dirigenza), per la quota non connessa all'effettivo incremento delle dotazioni organiche;
 
-b) entro il termine di un triennio, riduzione almeno del dieci per cento delle spese per prestazioni di servizi, di cui all'intervento 03 della spesa corrente;
+b) entro il termine di un quinquennio, riduzione almeno del 10 per cento delle spese per acquisti di beni e prestazioni di servizi di cui al macroaggregato 03 della spesa corrente, finanziate attraverso risorse proprie. Ai fini del computo della percentuale di riduzione, dalla base di calcolo sono esclusi gli stanziamenti destinati:
 
-c) entro il termine di un triennio, riduzione almeno del venticinque per cento delle spese per trasferimenti, di cui all'intervento 05 della spesa corrente, finanziate attraverso risorse proprie;
+1) alla copertura dei costi di gestione del servizio di smaltimento dei rifiuti solidi urbani;
+
+2) alla copertura dei costi di gestione del servizio di acquedotto;
+
+3) al servizio di trasporto pubblico locale;
+
+4) al servizio di illuminazione pubblica;
+
+5) al finanziamento delle spese relative all'accoglienza, su disposizione della competente autorita' giudiziaria, di minori in strutture protette in regime di convitto e semiconvitto;
 
 d) blocco dell'indebitamento, fatto salvo quanto previsto dal primo periodo del comma 8, lettera g), per i soli mutui connessi alla copertura di debiti fuori bilancio pregressi.
 
-9-bis. In deroga al comma 8, lettera g), e al comma 9, lettera d), del presente articolo e all'articolo 243-ter, i comuni che fanno ricorso alla procedura di riequilibrio finanziario pluriennale prevista dal presente articolo possono contrarre mutui, oltre i limiti di cui al comma 1 dell'articolo 204, necessari alla copertura di spese di investimento relative a progetti e interventi che garantiscano l'ottenimento di risparmi di gestione funzionali al raggiungimento degli obiettivi fissati nel piano di riequilibrio finanziario pluriennale, per un importo non superiore alle quote di capitale dei mutui e dei prestiti obbligazionari precedentemente contratti ed emessi, rimborsate nell'esercizio precedente
+9-bis. In deroga al comma 8, lettera g), e al comma 9, lettera d), del presente articolo e all'articolo 243-ter, i comuni che fanno ricorso alla procedura di riequilibrio finanziario pluriennale prevista dal presente articolo possono contrarre mutui, oltre i limiti di cui al comma 1 dell'articolo 204, necessari alla copertura di spese di investimento relative a progetti e interventi che garantiscano l'ottenimento di risparmi di gestione funzionali al raggiungimento degli obiettivi fissati nel piano di riequilibrio finanziario pluriennale, per un importo non superiore alle quote di capitale dei mutui e dei prestiti obbligazionari precedentemente contratti ed emessi, rimborsate nell'esercizio precedente.
