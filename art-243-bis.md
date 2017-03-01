@@ -56,6 +56,10 @@ b) entro il termine di un quinquennio, riduzione almeno del 10 per cento delle s
 
 5) al finanziamento delle spese relative all'accoglienza, su disposizione della competente autorita' giudiziaria, di minori in strutture protette in regime di convitto e semiconvitto;
 
+c) entro il termine di un quinquennio, riduzione almeno del 25 per cento delle spese per trasferimenti di cui al macroaggregato 04 della spesa corrente, finanziate attraverso risorse proprie. Ai fini del computo della percentuale di riduzione, dalla base di calcolo sono escluse le somme relative a trasferimenti destinati ad altri livelli istituzionali, a enti, agenzie o fondazioni lirico-sinfoniche;
+
+c-bis) ferma restando l'obbligatorieta' delle riduzioni indicate nelle lettere b) e c), l'ente locale ha facolta' di procedere a compensazioni, in valore assoluto e mantenendo la piena equivalenza delle somme, tra importi di spesa corrente, ad eccezione della spesa per il personale e ferme restando le esclusioni di cui alle medesime lettere b) e c) del presente comma. Tali compensazioni sono puntualmente evidenziate nel piano di riequilibrio approvato;
+
 d) blocco dell'indebitamento, fatto salvo quanto previsto dal primo periodo del comma 8, lettera g), per i soli mutui connessi alla copertura di debiti fuori bilancio pregressi.
 
 9-bis. In deroga al comma 8, lettera g), e al comma 9, lettera d), del presente articolo e all'articolo 243-ter, i comuni che fanno ricorso alla procedura di riequilibrio finanziario pluriennale prevista dal presente articolo possono contrarre mutui, oltre i limiti di cui al comma 1 dell'articolo 204, necessari alla copertura di spese di investimento relative a progetti e interventi che garantiscano l'ottenimento di risparmi di gestione funzionali al raggiungimento degli obiettivi fissati nel piano di riequilibrio finanziario pluriennale, per un importo non superiore alle quote di capitale dei mutui e dei prestiti obbligazionari precedentemente contratti ed emessi, rimborsate nell'esercizio precedente.
