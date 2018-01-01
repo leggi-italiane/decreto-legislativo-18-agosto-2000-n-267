@@ -8,9 +8,41 @@
 
 4. Le procedure esecutive intraprese nei confronti dell'ente sono sospese dalla data di deliberazione di ricorso alla procedura di riequilibrio finanziario pluriennale fino alla data di approvazione o di diniego di approvazione del piano di riequilibrio pluriennale di cui all'articolo 243-quater, commi 1 e 3.
 
-5. Il consiglio dell'ente locale, entro il termine perentorio di novanta giorni dalla data di esecutivita' della delibera di cui al comma 1, delibera un piano di riequilibrio finanziario pluriennale della durata massima di dieci anni, compreso quello in corso, corredato del parere dell'organo di revisione economico-finanziario.
+5. Il consiglio dell'ente locale, entro il termine perentorio di novanta giorni dalla data di esecutivita' della delibera di cui al comma 1, delibera un piano di riequilibrio finanziario pluriennale di durata compresa tra quattro e venti anni, compreso quello in corso, corredato del parere dell'organo di revisione economico-finanziario. Qualora, in caso di inizio mandato, la delibera di cui al presente comma risulti gia' presentata dalla precedente amministrazione, ordinaria o commissariale, e non risulti ancora intervenuta la delibera della Corte dei conti di approvazione o di diniego di cui all'articolo 243-quater, comma 3, l'amministrazione in carica ha facolta' di rimodulare il piano di riequilibrio, presentando la relativa delibera nei sessanta giorni successivi alla sottoscrizione della relazione di cui all'articolo 4-bis, comma 2, del decreto legislativo 6 settembre 2011, n. 149.
 
-Qualora, in caso di inizio mandato, la delibera di cui al presente comma risulti gia' presentata dalla precedente amministrazione, ordinaria o commissariale, e non risulti ancora intervenuta la delibera della Corte dei conti di approvazione o di diniego di cui all'articolo 243-quater, comma 3, l'amministrazione in carica ha facolta' di rimodulare il piano di riequilibrio, presentando la relativa delibera nei sessanta giorni successivi alla sottoscrizione della relazione di cui all'articolo 4-bis, comma 2, del decreto legislativo 6 settembre 2011, n. 149.
+5-bis. La durata massima del piano di riequilibrio finanziario pluriennale, di cui al primo periodo del comma 5, e' determinata sulla base del rapporto tra le passivita' da ripianare nel medesimo e l'ammontare degli impegni di cui al titolo I della spesa del rendiconto dell'anno precedente a quello di deliberazione del ricorso alla procedura di riequilibrio o dell'ultimo rendiconto approvato, secondo la seguente tabella:
+
+\+-------------------------------------+-------------------------+
+
+| | Durata massima del |
+
+| | piano |
+
+|Rapporto passivita'/impegni di cui | di riequilibrio |
+
+| al titolo I |finanziario pluriennale |
+
+\+------------------------------------ +-------------------------+
+
+| Fino al 20 per cento | 4 anni |
+
+\+------------------------------------ +-------------------------+
+
+| Superiore al 20 per cento e fino al| |
+
+| 60 per cento | 10 anni |
+
+\+-------------------------------------+-------------------------+
+
+| Superiore al 60 per cento e fino al| |
+
+| 100 per cento | 15 anni |
+
+\+-------------------------------------+-------------------------+
+
+| Oltre il 100 per cento | 20 anni |
+
+\+-------------------------------------+-------------------------+
 
 6. Il piano di riequilibrio finanziario pluriennale deve tenere conto di tutte le misure necessarie a superare le condizioni di squilibrio rilevate e deve, comunque, contenere:
 
@@ -23,6 +55,14 @@ c) l'individuazione, con relative quantificazione e previsione dell'anno di effe
 d) l'indicazione, per ciascuno degli anni del piano di riequilibrio, della percentuale di ripiano del disavanzo di amministrazione da assicurare e degli importi previsti o da prevedere nei bilanci annuali e pluriennali per il finanziamento dei debiti fuori bilancio.
 
 7. Ai fini della predisposizione del piano, l'ente e' tenuto ad effettuare una ricognizione di tutti i debiti fuori bilancio riconoscibili ai sensi dell'articolo 194. Per il finanziamento dei debiti fuori bilancio l'ente puo' provvedere anche mediante un piano di rateizzazione, della durata massima pari agli anni del piano di riequilibrio, compreso quello in corso, convenuto con i creditori.
+
+7-bis. Al fine di pianificare la rateizzazione dei pagamenti di cui al comma 7, l'ente locale interessato puo' richiedere all'agente della riscossione una dilazione dei carichi affidati dalle agenzie fiscali e relativi alle annualita' ricomprese nel piano di riequilibrio pluriennale dell'ente. Le rateizzazioni possono avere una durata temporale massima di dieci anni con pagamenti rateali mensili. Alle rateizzazioni concesse si applica la disciplina di cui all'articolo 19, commi 1-quater, 3 e 3-bis, del decreto del Presidente della Repubblica 29 settembre 1973, n. 602. Sono dovuti gli interessi di dilazione di cui all'articolo 21 del citato decreto del Presidente della Repubblica n. 602 del 1973.
+
+7-ter. Le disposizioni del comma 7-bis si applicano anche ai carichi affidati dagli enti gestori di forme di previdenza e assistenza obbligatoria.
+
+7-quater. Le modalita' di applicazione delle disposizioni dei commi 7-bis e 7-ter sono definite con decreto del Ministero dell'economia e delle finanze, di concerto con il Ministero del lavoro e delle politiche sociali, da adottare entro trenta giorni dalla data di entrata in vigore della presente disposizione.
+
+7-quinquies. L'ente locale e' tenuto a rilasciare apposita delegazione di pagamento ai sensi dell'articolo 206 quale garanzia del pagamento delle rate relative ai carichi delle agenzie fiscali e degli enti gestori di forme di previdenza e assistenza obbligatoria di cui ai commi 7-bis e 7-ter
 
 8. Al fine di assicurare il prefissato graduale riequilibrio finanziario, per tutto il periodo di durata del piano, l'ente:
 
