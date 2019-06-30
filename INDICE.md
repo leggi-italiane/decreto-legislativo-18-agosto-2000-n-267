@@ -267,7 +267,7 @@
 - [Articolo 229 · Conto economico](art-229.md)
 - [Articolo 230 · Lo stato patrimoniale e conti patrimoniali speciali](art-230.md)
 - [Articolo 231 · (La relazione sulla gestione).](art-231.md)
-- [Articolo 232 · (Contabilita' economico-patrimoniale).](art-232.md)
+- [Articolo 232 · (Contabilita' economico-patrimoniale)](art-232.md)
 - [Art. 233. · Conti degli agenti contabili interni](art-233.md)
 - [Articolo 233-bis · (Il bilancio consolidato)](art-233-bis.md)
 - [TITOLO VII · REVISIONE ECONONIICO-FINANZIARIA](altro/chp_XXXVI.md)

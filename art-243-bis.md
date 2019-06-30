@@ -8,41 +8,51 @@
 
 4. Le procedure esecutive intraprese nei confronti dell'ente sono sospese dalla data di deliberazione di ricorso alla procedura di riequilibrio finanziario pluriennale fino alla data di approvazione o di diniego di approvazione del piano di riequilibrio pluriennale di cui all'articolo 243-quater, commi 1 e 3.
 
-5. Il consiglio dell'ente locale, entro il termine perentorio di novanta giorni dalla data di esecutivita' della delibera di cui al comma 1, delibera un piano di riequilibrio finanziario pluriennale di durata compresa tra quattro e venti anni, compreso quello in corso, corredato del parere dell'organo di revisione economico-finanziario. Qualora, in caso di inizio mandato, la delibera di cui al presente comma risulti gia' presentata dalla precedente amministrazione, ordinaria o commissariale, e non risulti ancora intervenuta la delibera della Corte dei conti di approvazione o di diniego di cui all'articolo 243-quater, comma 3, l'amministrazione in carica ha facolta' di rimodulare il piano di riequilibrio, presentando la relativa delibera nei sessanta giorni successivi alla sottoscrizione della relazione di cui all'articolo 4-bis, comma 2, del decreto legislativo 6 settembre 2011, n. 149.
+5. Il consiglio dell'ente locale, entro il termine perentorio di novanta giorni dalla data di esecutivita' della delibera di cui al comma 1, delibera un piano di riequilibrio finanziario pluriennale di durata compresa tra quattro e venti anni, compreso quello in corso, corredato del parere dell'organo di revisione economico-finanziario.
+
+Qualora, in caso di inizio mandato, la delibera di cui al presente comma risulti gia' presentata dalla precedente amministrazione, ordinaria o commissariale, e non risulti ancora intervenuta la delibera della Corte dei conti di approvazione o di diniego di cui all'articolo 243-quater, comma 3, l'amministrazione in carica ha facolta' di rimodulare il piano di riequilibrio, presentando la relativa delibera nei sessanta giorni successivi alla sottoscrizione della relazione di cui all'articolo 4-bis, comma 2, del decreto legislativo 6 settembre 2011, n. 149.
 
 5-bis. La durata massima del piano di riequilibrio finanziario pluriennale, di cui al primo periodo del comma 5, e' determinata sulla base del rapporto tra le passivita' da ripianare nel medesimo e l'ammontare degli impegni di cui al titolo I della spesa del rendiconto dell'anno precedente a quello di deliberazione del ricorso alla procedura di riequilibrio o dell'ultimo rendiconto approvato, secondo la seguente tabella:
 
-\+-------------------------------------+-------------------------+
+|===============================|===============================|
 
-| | Durata massima del |
+| Rapporto passivita'/impegni | Durata massima del piano |
 
-| | piano |
+| di cui al titolo I | di riequilibrio finanziario |
 
-|Rapporto passivita'/impegni di cui | di riequilibrio |
+| | pluriennale |
 
-| al titolo I |finanziario pluriennale |
-
-\+------------------------------------ +-------------------------+
+|===============================|===============================|
 
 | Fino al 20 per cento | 4 anni |
 
-\+------------------------------------ +-------------------------+
+|-------------------------------|-------------------------------|
 
-| Superiore al 20 per cento e fino al| |
+| Superiore al 20 per cento | 10 anni |
 
-| 60 per cento | 10 anni |
+| e fino al 60 per cento | |
 
-\+-------------------------------------+-------------------------+
+|-------------------------------|-------------------------------|
 
-| Superiore al 60 per cento e fino al| |
+| Superiore al 60 per cento | 15 anni |
 
-| 100 per cento | 15 anni |
+| e fino al 100 per cento per i | |
 
-\+-------------------------------------+-------------------------+
+| comuni fino a 60.000 abitanti | |
 
-| Oltre il 100 per cento | 20 anni |
+|-------------------------------|-------------------------------|
 
-\+-------------------------------------+-------------------------+
+| Oltre il 60 per cento per i | 20 anni |
+
+| comuni con popolazione | |
+
+| superiore a 60.000 abitanti | |
+
+| e oltre il 100 per cento per | |
+
+| tutti gli altri comuni | |
+
+|===============================|===============================|
 
 6. Il piano di riequilibrio finanziario pluriennale deve tenere conto di tutte le misure necessarie a superare le condizioni di squilibrio rilevate e deve, comunque, contenere:
 
@@ -62,7 +72,7 @@ d) l'indicazione, per ciascuno degli anni del piano di riequilibrio, della perce
 
 7-quater. Le modalita' di applicazione delle disposizioni dei commi 7-bis e 7-ter sono definite con decreto del Ministero dell'economia e delle finanze, di concerto con il Ministero del lavoro e delle politiche sociali, da adottare entro trenta giorni dalla data di entrata in vigore della presente disposizione.
 
-7-quinquies. L'ente locale e' tenuto a rilasciare apposita delegazione di pagamento ai sensi dell'articolo 206 quale garanzia del pagamento delle rate relative ai carichi delle agenzie fiscali e degli enti gestori di forme di previdenza e assistenza obbligatoria di cui ai commi 7-bis e 7-ter
+7-quinquies. L'ente locale e' tenuto a rilasciare apposita delegazione di pagamento ai sensi dell'articolo 206 quale garanzia del pagamento delle rate relative ai carichi delle agenzie fiscali e degli enti gestori di forme di previdenza e assistenza obbligatoria di cui ai commi 7-bis e 7-ter.
 
 8. Al fine di assicurare il prefissato graduale riequilibrio finanziario, per tutto il periodo di durata del piano, l'ente:
 
