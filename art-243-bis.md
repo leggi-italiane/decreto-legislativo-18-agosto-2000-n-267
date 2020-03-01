@@ -14,45 +14,25 @@ Qualora, in caso di inizio mandato, la delibera di cui al presente comma risulti
 
 5-bis. La durata massima del piano di riequilibrio finanziario pluriennale, di cui al primo periodo del comma 5, e' determinata sulla base del rapporto tra le passivita' da ripianare nel medesimo e l'ammontare degli impegni di cui al titolo I della spesa del rendiconto dell'anno precedente a quello di deliberazione del ricorso alla procedura di riequilibrio o dell'ultimo rendiconto approvato, secondo la seguente tabella:
 
-|===============================|===============================|
+Rapporto passivita'/impegni di cui al titolo I
 
-| Rapporto passivita'/impegni | Durata massima del piano |
+Durata massima del piano di riequilibrio finanziario pluriennale
 
-| di cui al titolo I | di riequilibrio finanziario |
+Fino al 20 per cento
 
-| | pluriennale |
+4 anni
 
-|===============================|===============================|
+Superiore al 20 per cento e fino al 60 per cento
 
-| Fino al 20 per cento | 4 anni |
+10 anni
 
-|-------------------------------|-------------------------------|
+Superiore al 60 per cento e fino al 100 per cento per i comuni fino a 60.000 abitanti
 
-| Superiore al 20 per cento | 10 anni |
+15 anni
 
-| e fino al 60 per cento | |
+Oltre il 60 per cento per i comuni con popolazione superiore a 60.000 abitanti e oltre il 100 per cento per tutti gli altri comuni
 
-|-------------------------------|-------------------------------|
-
-| Superiore al 60 per cento | 15 anni |
-
-| e fino al 100 per cento per i | |
-
-| comuni fino a 60.000 abitanti | |
-
-|-------------------------------|-------------------------------|
-
-| Oltre il 60 per cento per i | 20 anni |
-
-| comuni con popolazione | |
-
-| superiore a 60.000 abitanti | |
-
-| e oltre il 100 per cento per | |
-
-| tutti gli altri comuni | |
-
-|===============================|===============================|
+20 anni
 
 6. Il piano di riequilibrio finanziario pluriennale deve tenere conto di tutte le misure necessarie a superare le condizioni di squilibrio rilevate e deve, comunque, contenere:
 
@@ -112,4 +92,4 @@ c-bis) ferma restando l'obbligatorieta' delle riduzioni indicate nelle lettere b
 
 d) blocco dell'indebitamento, fatto salvo quanto previsto dal primo periodo del comma 8, lettera g), per i soli mutui connessi alla copertura di debiti fuori bilancio pregressi.
 
-9-bis. In deroga al comma 8, lettera g), e al comma 9, lettera d), del presente articolo e all'articolo 243-ter, i comuni che fanno ricorso alla procedura di riequilibrio finanziario pluriennale prevista dal presente articolo possono contrarre mutui, oltre i limiti di cui al comma 1 dell'articolo 204, necessari alla copertura di spese di investimento relative a progetti e interventi che garantiscano l'ottenimento di risparmi di gestione funzionali al raggiungimento degli obiettivi fissati nel piano di riequilibrio finanziario pluriennale, per un importo non superiore alle quote di capitale dei mutui e dei prestiti obbligazionari precedentemente contratti ed emessi, rimborsate nell'esercizio precedente.
+9-bis. In deroga al comma 8, lettera g), e al comma 9, lettera d), del presente articolo e all'articolo 243-ter, i comuni che fanno ricorso alla procedura di riequilibrio finanziario pluriennale prevista dal presente articolo possono contrarre mutui, oltre i limiti di cui al comma 1 dell'articolo 204, necessari alla copertura di spese di investimento relative a progetti e interventi che garantiscano l'ottenimento di risparmi di gestione funzionali al raggiungimento degli obiettivi fissati nel piano di riequilibrio finanziario pluriennale, per un importo non superiore alle quote di capitale dei mutui e dei prestiti obbligazionari precedentemente contratti ed emessi, rimborsate nell'esercizio precedente , nonche' alla copertura, anche a titolo di anticipazione, di spese di investimento strettamente funzionali all'ordinato svolgimento di progetti e interventi finanziati in prevalenza con risorse provenienti dall'Unione europea o da amministrazioni ed enti nazionali, pubblici o privati.
