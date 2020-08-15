@@ -183,7 +183,7 @@
 - [Art. 161. · (Certificazioni finanziarie e invio di dati contabili)](art-161.md)
 - [TITOLO II · PROGRAMMAZIONE E BILANCI CAPO I Programmazione](altro/chp_XXI.md)
 - [Articolo 162 · Principi del bilancio](art-162.md)
-- [Articolo 163 · (Esercizio provvisorio e gestione provvisoria).](art-163.md)
+- [Articolo 163 · (Esercizio provvisorio e gestione provvisoria)](art-163.md)
 - [Articolo 164 · (Caratteristiche del bilancio)](art-164.md)
 - [Articolo 165 · Struttura del bilancio](art-165.md)
 - [Articolo 166 · Fondo di riserva](art-166.md)

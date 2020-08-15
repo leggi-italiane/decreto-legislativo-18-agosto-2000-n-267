@@ -1,4 +1,4 @@
-## Art. 243-quinquies. · (Misure per garantire la stabilita' finanziaria degli enti locali sciolti per fenomeni di infiltrazione e di condizionamento di tipo mafioso).
+## Art. 243-quinquies. · Misure per garantire la stabilita' finanziaria degli enti locali sciolti per fenomeni di infiltrazione e di condizionamento di tipo mafioso).
 
 1. Per la gestione finanziaria degli enti locali sciolti ai sensi dell'articolo 143, per i quali sussistono squilibri strutturali di bilancio, in grado di provocare il dissesto finanziario, la commissione straordinaria per la gestione dell'ente, entro sei mesi dal suo insediamento, puo' richiedere una anticipazione di cassa da destinare alle finalita' di cui al comma 2.
 
@@ -6,4 +6,4 @@
 
 3. L'anticipazione e' concessa con decreto del Ministero dell'interno di concerto con il Ministero dell'economia e delle finanze, nei limiti di 20 milioni di euro annui a valere sulle dotazioni del fondo di rotazione di cui all'articolo 243-ter.
 
-4. Il decreto ministeriale di cui al comma 3 stabilisce altresi' le modalita' per la restituzione dell'anticipazione straordinaria in un periodo massimo di dieci anni a decorrere dall'anno successivo a quello in cui e' erogata l'anticipazione
+4. Il decreto ministeriale di cui al comma 3 stabilisce altresi' le modalita' per la restituzione dell'anticipazione straordinaria in un periodo massimo di dieci anni a decorrere dall'anno successivo a quello in cui e' erogata l'anticipazione.
