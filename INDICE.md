@@ -189,7 +189,7 @@
 - [Articolo 166 · Fondo di riserva](art-166.md)
 - [Art. 167. · (Fondo crediti di dubbia esigibilita' e altri fondi per spese potenziali).](art-167.md)
 - [Articolo 168](art-168.md)
-- [Articolo 169 · (Piano esecutivo di gestione).](art-169.md)
+- [Articolo 169 · (Piano esecutivo di gestione)](art-169.md)
 - [Articolo 170 · (Documento unico di programmazione)](art-170.md)
 - [Articolo 172 · (Altri allegati al bilancio di previsione).](art-172.md)
 - [Articolo 173 · Valori monetari](art-173.md)
